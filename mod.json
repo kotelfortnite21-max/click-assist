@@ -1,4 +1,4 @@
-{
+﻿{
 	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
@@ -6,11 +6,16 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "pomelogd.click-assist",
+	"id": "you.click-assist",
 	"name": "Click Assist",
-	"version": "v0.3.0",
-	"developer": "pomelogd",
-	"description": "A recreation of the dynamic mod, that buffers your inputs.",
+	"version": "v0.3.1",
+	"developer": "You",
+	"description": "Click Assist settings and level lifecycle integration.",
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
 	"tags": [
 		"gameplay",
 		"utility"

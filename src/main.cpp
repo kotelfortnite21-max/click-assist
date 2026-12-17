@@ -454,9 +454,11 @@ class $modify(AssistPause, PauseLayer) {
     void customSetup() {
         PauseLayer::customSetup();
 
+        CCNode* sprite = CCSprite::create("assist-button.png"_spr);
+        if (sprite) sprite->setScale(0.45f);
+        else sprite = ButtonSprite::create("Assist"); // icon missing: text button
         auto button = CCMenuItemSpriteExtra::create(
-            ButtonSprite::create("Assist"), this,
-            menu_selector(AssistPause::onAssist));
+            sprite, this, menu_selector(AssistPause::onAssist));
         auto menu = CCMenu::create();
         menu->addChild(button);
         menu->setPosition({50.f, 30.f});
