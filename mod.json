@@ -1,0 +1,118 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "you.click-assist",
+	"name": "Click Assist",
+	"version": "v0.3.0",
+	"developer": "You",
+	"description": "Click Assist settings and level lifecycle integration.",
+	"tags": [
+		"gameplay",
+		"utility"
+	],
+	"settings": {
+		"enabled": {
+			"name": "Assist Enabled",
+			"description": "Enable Click Assist while playing a level.",
+			"type": "bool",
+			"default": true
+		},
+		"leeway": {
+			"name": "Leeway (240 TPS frames)",
+			"description": "Maximum number of 240 TPS frames available for an assisted correction.",
+			"type": "int",
+			"default": 12,
+			"min": 1,
+			"max": 60,
+			"control": {
+				"slider": true,
+				"slider-step": 1
+			}
+		},
+		"spam": {
+			"name": "Assist during spam",
+			"description": "Allow buffered corrections during rapid clicking.",
+			"type": "bool",
+			"default": true
+		},
+		"spam-leeway": {
+			"name": "Spam leeway (240 TPS frames)",
+			"description": "Maximum correction delay while rapid clicking.",
+			"type": "int",
+			"default": 3,
+			"min": 1,
+			"max": 12,
+			"control": {
+				"slider": true,
+				"slider-step": 1
+			}
+		},
+		"lookahead": {
+			"name": "Look-ahead (frames)",
+			"description": "Number of frames considered by the assist simulation.",
+			"type": "int",
+			"default": 480,
+			"min": 120,
+			"max": 960
+		},
+		"danger": {
+			"name": "Fix only if death within (frames)",
+			"description": "Only apply assistance when a death is detected within this frame window.",
+			"type": "int",
+			"default": 130,
+			"min": 30,
+			"max": 480
+		},
+		"sixty-tick-correction": {
+			"name": "60 Tick Correction",
+			"description": "Look 60 frames ahead and only fix deaths within 60 frames. Overrides Look-ahead and Fix only if death within while on. Faster, but shorter-sighted than the defaults.",
+			"type": "bool",
+			"default": false
+		},
+		"cube": {
+			"name": "Cube",
+			"type": "bool",
+			"default": true
+		},
+		"ship": {
+			"name": "Ship",
+			"type": "bool",
+			"default": true
+		},
+		"ball": {
+			"name": "Ball",
+			"type": "bool",
+			"default": true
+		},
+		"ufo": {
+			"name": "UFO",
+			"type": "bool",
+			"default": true
+		},
+		"wave": {
+			"name": "Wave",
+			"type": "bool",
+			"default": true
+		},
+		"robot": {
+			"name": "Robot",
+			"type": "bool",
+			"default": true
+		},
+		"spider": {
+			"name": "Spider",
+			"type": "bool",
+			"default": true
+		},
+		"swing": {
+			"name": "Swing",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
