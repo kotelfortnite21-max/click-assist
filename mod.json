@@ -6,11 +6,11 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "you.click-assist",
+	"id": "pomelogd.click-assist",
 	"name": "Click Assist",
 	"version": "v0.3.0",
-	"developer": "You",
-	"description": "Click Assist settings and level lifecycle integration.",
+	"developer": "pomelogd",
+	"description": "A recreation of the dynamic mod, that buffers your inputs.",
 	"tags": [
 		"gameplay",
 		"utility"
